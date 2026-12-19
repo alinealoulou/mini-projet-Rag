@@ -11,4 +11,3 @@ Tous les documents sont tunisiens, publics et en français. Total : 19 pages.
 | doc04 | doc04_bourses_hongrie_2026_2027.pdf | Offre de bourses d'études en Hongrie au titre de l'année universitaire 2026-2027 | MESRS – Direction Générale de la Coopération Internationale (relayé par l'ISI Kef) | https://isikef.rnu.tn/userfiles/files/AU2526/ANNONCE/BOURSE/Bourse%20%20d'etude%20hongrie.pdf | 2025-2026 | 2026-12-12 | PDF scanné avec couche texte (OCR) | 5 | Appel public |
 | doc05 | doc05_guide_lmd_isgis.pdf | Le Guide LMD de l'Étudiant ISGIS (réf. ID.MA65, v01) | Institut Supérieur de Gestion Industrielle de Sfax | https://isgis.rnu.tn/userfiles/files/GUIDE%20ETUDIANT%20ISGIS.pdf | 18/06/2026 | 2026-12-12 | PDF texte | 9 | Document public |
 
-Remarque : doc01 à doc03 ont été obtenus en copiant le contenu des pages idaraty.tn (sections Résumé, Pré-requis, Étapes, Compléments d'informations) dans un PDF ; les menus et le pied de page du site ont été exclus.

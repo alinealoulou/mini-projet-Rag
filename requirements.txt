@@ -1,0 +1,11 @@
+# Versions minimales testées pour Python 3.13 (on épinglera les versions exactes à l'étape 11 avec pip freeze)
+pymupdf>=1.25
+langchain-text-splitters>=0.3
+sentence-transformers>=3.3
+chromadb>=1.0
+groq>=0.30
+python-dotenv>=1.0
+streamlit>=1.40
+pandas>=2.2
+# [AVANCÉ] recherche lexicale BM25 (étape 12)
+rank-bm25>=0.2.2

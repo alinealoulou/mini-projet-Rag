@@ -1,0 +1,9 @@
+# Secrets
+.env
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Generated vector index (rebuilt with: python build_index.py)
+data/index/

@@ -1,0 +1,11 @@
+# Professional theme: white / light grey, muted violet accent, soft pink only as a detail
+[theme]
+base = "light"
+primaryColor = "#6D5BD0"              # muted violet (buttons, slider, toggle)
+backgroundColor = "#FFFFFF"           # white page
+secondaryBackgroundColor = "#F6F5FA"  # very light grey-lavender (sidebar, inputs)
+textColor = "#1F2333"                 # dark slate text
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
